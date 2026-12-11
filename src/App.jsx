@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import { Link, useNavigate } from "react-router-dom";
 import { useMotion } from "./MotionContext";
 import React, {
@@ -1143,6 +1144,7 @@ export function App({ onReplayIntro }) {
                 </div>
               </div>
             </div>
+                      <Team showPageLink />
           </section>
         </div>
         <section className="evidence-section wrap" id="evidence">

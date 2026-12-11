@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import {
   Component,
   lazy,
@@ -45,6 +46,8 @@ function RouteFocus() {
       "/request-pilot": "Request a scoped pilot",
       "/resources": "Resource library",
       "/company": "About",
+      "/team": "Team",
+      "/team/": "Team",
       "/contact": "Contact",
       "/sign-in": "Workspace access",
       "/legal/privacy": "Preview privacy notice",
@@ -142,6 +145,7 @@ function Site() {
         >
           <Routes>
             <Route path="/" element={<App onReplayIntro={replay} />} />
+            <Route path="/team" element={<main id="main"><Team standalone /></main>} />
             <Route path="*" element={<SupportPages />} />
           </Routes>
         </Suspense>

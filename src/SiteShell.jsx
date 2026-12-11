@@ -239,6 +239,7 @@ export function SiteFooter() {
       "Company",
       [
         { to: "/company", label: "About TrialQueue" },
+        { to: "/team/", label: "Team" },
         { to: "/contact", label: "Contact" },
         { to: "/request-pilot", label: "Request a scoped pilot" },
         { to: "/sign-in", label: "Sign in" },
